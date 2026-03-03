@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0b1220;
+  color: #e5e7eb;
+}
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid hsl(200, 90%, 16%);
+  margin-bottom: 20px;
+  box-shadow: 0 0 0px;
+}
+/* HERO */
+.hero {
+  height: 100vh;
+  text-align: center;
+  padding-top: 150px;
+  background: linear-gradient(135deg, #4f46e5, #020617);
+}
+
+.hero span {
+  color: #22d3ee; /* bright accent */
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #22d3ee;
+  color: #020617;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #06b6d4;
+  transform: translateY(-2px);
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 10%;
+}
+
+/* SKILLS */
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.skill-grid span {
+  background: #111827;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+}
+
+/* PROJECT CARD */
+.project-card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #1f2937;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: #22d3ee;
+}
+
+.project-card a {
+  color: #22d3ee;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: #cbd5e1;
+}
+
+/* ================= ANIMATIONS ================= */
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* fade in animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* floating animation for profile */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* hero text animation */
+.hero h1,
+.hero p,
+.hero .btn {
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.hero h1 {
+  animation-delay: 0.2s;
+}
+
+.hero p {
+  animation-delay: 0.5s;
+}
+
+.hero .btn {
+  animation-delay: 0.8s;
+}
+
+/* profile image float */
+.profile-pic {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* skill hover animation */
+.skill-grid span {
+  transition: all 0.3s ease;
+}
+
+.skill-grid span:hover {
+  transform: translateY(-5px) scale(1.05);
+  border-color: #22d3ee;
+}
+
+/* project card smooth hover */
+.project-card {
+  transition: all 0.35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 15px 40px rgba(34, 211, 238, 0.15);
+}
+
+/* button click effect */
+.btn:active {
+  transform: scale(0.96);
+}
+
+/* scroll reveal */
+.hidden {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
