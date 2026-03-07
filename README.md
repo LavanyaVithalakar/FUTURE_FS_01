@@ -1,5 +1,7 @@
 # 🌐 Personal Portfolio — Lavanya Vithalakar
 <img width="1053" height="6237" alt="portfolio" src="https://github.com/user-attachments/assets/1c2f4704-443c-4e31-9e8b-6ddba742c4c7" />
+<img width="1053" height="6237" alt="ss" src="https://github.com/user-attachments/assets/57208ea1-5004-4f20-a5a1-746e0ec72f0a" />
+
 
 
 A modern, responsive personal portfolio website built using **HTML, CSS, and JavaScript**.  
@@ -200,5 +202,6 @@ portfolio/
 - Google Fonts for typography
 - Formspree for contact form backend
 - Various online tutorials and resources
+
 
 
